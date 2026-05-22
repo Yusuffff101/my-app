@@ -1,22 +1,21 @@
 import { useState } from 'react'
-import './App.css'
+//import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [color, setColor] = useState("green")
 
   return (
-    <>
-      <div className='bg-green-300'>
-        <h1> Welcome to my New App</h1>
-        <button className= 'm-4' onClick={() => setCount(count + 1)}>
-          Click me!
-        </button>
-        <button className= 'm-4' onClick={() => setCount(count -1)}>
-          Dont click me!!
-        </button>
-        <p> Count: {count} </p>
+    <div
+      className="w-full h-screen duration-200"
+      style={{ backgroundColor: color }}
+    >
+      <div className="fixed bottom-10 left-30 right-30 flex flex-wrap justify-center gap-4 rounded" style={{backgroundColor: 'white'}}>
+        <button onClick={() => setColor("red")}>Red</button>
+        <button onClick={() => setColor("green")}>Green</button>
+        <button onClick={() => setColor("blue")}>Blue</button>
+        <button onClick={() => setColor("olive")}>Olive</button>
       </div>
-    </>
+    </div>
   )
 }
 
